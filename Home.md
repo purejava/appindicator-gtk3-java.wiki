@@ -100,6 +100,6 @@ public class QuitCallback implements GCallback {
 ```
 ## Software stack
 Some notes on requirements to get appindicator support:
-- libayatana-appindicator is a native library, that needs to be installed on the system. It is on most recent Linux desktop environments though. On Ubuntu, the package is named `libayatana-appindicator3-1`, on Arch linux it's called `libayatana-appindicator`. Please note, that it might be necessary to install a required package in order to make the lib visible to java. It's a dev-package called `libayatana-appindicator3-dev`.
-- There is another native library, that's used as a fall back, if it is installed on the system: libappindicator. On Ubuntu, the package is named `libappindicator3-1`, on Arch linux it's called `libappindicator-gtk3`. The dev package is named `libappindicator3-dev`.
+- libayatana-appindicator is a native library, that needs to be installed on the system. It is on most recent Linux desktop environments though. On Ubuntu, the package is named `libayatana-appindicator3-1`, on Arch linux it's called `libayatana-appindicator`.
+- There is another native library, that's used as a fall back, if it is installed on the system: libappindicator. On Ubuntu, the package is named `libappindicator3-1`, on Arch linux it's called `libappindicator-gtk3`.
 - Recent GNOME desktop environments by default do not allow the SystemTray icon to be shown. It's necessary to install the [Appindicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) plugin to show an appindicator icon at all
