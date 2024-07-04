@@ -8,6 +8,11 @@ The icons used for the tray icon itself can be SVG, that scale and should look o
 # Requirements
 ## Coding
 After adding the Maven artifact to your code, you can simply define an appindicator tray icon like this:
+### From release 1.4.1
+A new method allows to set an entry in the tray menu insensitive:
+```java
+Gtk.widgetSetSensitive(gtkMenuItem, false);
+```
 ### From release 1.4.0
 A new public API eases use of the bindings:
 ```java
