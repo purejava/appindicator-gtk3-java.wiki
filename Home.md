@@ -1,5 +1,5 @@
 # Introduction
-These are Java bindings for libayatana-appindicator and libappindicator-gtk3, created with jextract on Java 22. They make it possible to build appindicator tray icons for Java applications.
+These are Java bindings for libayatana-appindicator and libappindicator-gtk3, created with jextract on Java 25. They make it possible to build appindicator tray icons for Java applications.
 
 <img width="213" alt="Bildschirmfoto 2023-04-11 um 18 43 00" src="https://user-images.githubusercontent.com/1822238/231952645-61d4a2e3-b292-40bf-aa58-c742ef925418.png">
 
